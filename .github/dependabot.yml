@@ -1,6 +1,7 @@
 version: 2
 updates:
   - package-ecosystem: "bun"
+    assignees: ["kacigaya"]
     directory: "/"
     schedule:
       interval: "weekly"
@@ -17,10 +18,12 @@ updates:
           - "next"
           - "eslint-config-next"
   - package-ecosystem: "docker"
+    assignees: ["kacigaya"]
     directory: "/"
     schedule:
       interval: "weekly"
   - package-ecosystem: "github-actions"
+    assignees: ["kacigaya"]
     directory: "/"
     schedule:
       interval: "weekly"
